@@ -126,4 +126,4 @@ The palette and motion tokens are centralized in `tailwind.config.js`:
 
 ---
 
-© MD Zamad Maruf. Built for a portfolio showcase.
+© Anas Sanderwale. Built for a portfolio showcase.

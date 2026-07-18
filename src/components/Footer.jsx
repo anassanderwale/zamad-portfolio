@@ -68,7 +68,7 @@ export default function Footer() {
 
         <div className="mt-10 flex flex-col items-center justify-between gap-4 border-t border-white/5 pt-6 sm:flex-row">
           <p className="text-xs text-slate-500">
-            © {new Date().getFullYear()} {profile.name}. All rights reserved.
+            ©  Designed & Developed by <span className="text-gold font-medium">Anas Sanderwale</span>.
           </p>
           <a
             href="#home"
